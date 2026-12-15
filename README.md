@@ -98,7 +98,7 @@ Tests cover webhook retry deduplication, tenant isolation in the dashboard API, 
 
 ## Screenshots and GitHub
 
-Screenshots of the dashboard preview and Swagger UI are in `screenshots/dashboard.jpg` and `screenshots/swagger.jpg`. No GitHub remote is configured in this workspace; push the reviewed project to your repository when ready.
+Screenshots of the dashboard preview and Swagger UI are in `screenshots/dashboard.jpg` and `screenshots/swagger.jpg`. The project repository is [MIHIRGHADSHI/webhook_task](https://github.com/MIHIRGHADSHI/webhook_task).
 
 ## Production notes
 
